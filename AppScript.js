@@ -7,7 +7,7 @@ function onEditHandler(e) {
   // verificacion de spreadSheet
   let hoja;
   try {
-    hoja = SpreadsheetApp.getActiveSpreadsheet.getSheetByName("RADICADOR");
+    hoja = SpreadsheetApp.getActiveSpreadsheet().getSheetByName("RADICADOR");
   } 
   catch (err) {
     // Enviar error como correo
